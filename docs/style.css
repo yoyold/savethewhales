@@ -403,3 +403,7 @@ a, button, input[type="submit"], input[type="button"] {
     text-align: left;
   }
 }
+
+footer a {
+  color: inherit;
+}

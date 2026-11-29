@@ -27,10 +27,10 @@
       <p>This website is operated by:</p>
       
       <div class="contact-info">
-        <p><strong>Lukas Dony</strong></p>
+        <p><strong id="operator-name"><noscript>(name shown with JavaScript enabled)</noscript></strong></p>
         <p>Save the Whales was a school project</p>
         <p>The sole purpose is to inform and raise awareness.</p>
-        <p>https://github.com/yoyold</p>
+        <p><a href="https://github.com/yoyold">github.com/yoyold</a></p>
       </div>
 
       <h3>Disclaimer</h3>
@@ -40,13 +40,17 @@
       <p>The content and works published on this website are governed by copyright laws. Any duplication, processing, distribution, or any form of commercialization beyond the scope of copyright law requires the written consent of the respective author or creator.</p>
 
       <h3>Privacy Policy</h3>
-      <p>We are committed to protecting your privacy. This website does not collect personal data unless voluntarily provided by visitors for specific purposes.</p>
+      <p>This website sets no cookies, uses no tracking and loads no third-party resources. It is hosted on GitHub Pages, which processes technical access data such as your IP address. Full details, including your rights under the GDPR, are in the <a href="https://yoyold.github.io/yoyoldhp/datenschutz.html">privacy policy (German)</a>.</p>
     </section>
   </main>
 
   <footer>
     <div class="wave-decoration-footer"></div>
-    <p>&copy; 2026 by Lukas Dony. Save the Whales. All rights reserved.</p>
+    <p>&copy; 2026 by yoyold. Save the Whales. All rights reserved. &middot; <a href="https://yoyold.github.io/yoyoldhp/datenschutz.html">Privacy Policy (Datenschutz)</a></p>
   </footer>
+  <script>
+    // Assembled at runtime so the name does not appear in the page source.
+    document.getElementById('operator-name').textContent = String.fromCharCode(76,117,107,97,115,32,68,111,110,121);
+  </script>
 </body>
 </html>
